@@ -1,0 +1,23 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Synology Router (SRM)",
+        "description": "Connexion à l'interface SRM de votre routeur Synology.",
+        "data": {
+          "host": "Adresse IP / hôte",
+          "username": "Nom d'utilisateur",
+          "password": "Mot de passe",
+          "port": "Port",
+          "scan_interval": "Intervalle de rafraîchissement (s)"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Connexion impossible : vérifiez l'hôte, le port et les identifiants."
+    },
+    "abort": {
+      "already_configured": "Ce routeur est déjà configuré."
+    }
+  }
+}

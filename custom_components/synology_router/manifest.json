@@ -1,0 +1,12 @@
+{
+  "domain": "synology_router",
+  "name": "Synology Router (SRM)",
+  "version": "1.4.0",
+  "config_flow": true,
+  "documentation": "https://github.com/jolabs40/synology_router",
+  "issue_tracker": "https://github.com/jolabs40/synology_router/issues",
+  "dependencies": ["device_tracker"],
+  "codeowners": ["@jolabs40"],
+  "requirements": [],
+  "iot_class": "local_polling"
+}

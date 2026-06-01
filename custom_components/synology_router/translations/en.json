@@ -1,0 +1,23 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Synology Router (SRM)",
+        "description": "Connect to your Synology router's SRM interface.",
+        "data": {
+          "host": "IP address / host",
+          "username": "Username",
+          "password": "Password",
+          "port": "Port",
+          "scan_interval": "Refresh interval (s)"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Cannot connect: check the host, port and credentials."
+    },
+    "abort": {
+      "already_configured": "This router is already configured."
+    }
+  }
+}
